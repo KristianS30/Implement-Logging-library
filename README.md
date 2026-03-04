@@ -2,7 +2,7 @@
 
 ## Requirements / versions used
 
-Winston: 3.11.0
+Winston: 3.11.0  
 NodeJS: 22.19.0
 
 ## Initialization
